@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="599 4021.35 98 98" fill="none"><defs><linearGradient id="paint4_linear_1150_99" x1="664.898" y1="4083.87" x2="629.415" y2="4058.52" gradientUnits="userSpaceOnUse">
+<stop stop-color="#562FAB" />
+<stop offset="1" stop-color="#2F41B1" />
+</linearGradient>
+</defs><rect x="599" y="4021.35" width="98" height="98" rx="33.7931" fill="#0E0E1A" />
+<circle cx="648.001" cy="4070.35" r="28.7241" fill="url(#paint4_linear_1150_99)" />
+<circle cx="647.999" cy="4070.35" r="11.8276" fill="#FEFEFE" />
+</svg>
